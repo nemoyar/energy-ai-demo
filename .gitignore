@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/raw/
+data/processed/
+data/ml/
+web/public/data/
+web/dist/
+web/node_modules/
+!web/package-lock.json
+*.parquet
